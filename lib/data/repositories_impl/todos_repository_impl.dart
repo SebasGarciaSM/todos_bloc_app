@@ -1,5 +1,3 @@
-import 'dart:convert';
-
 import 'package:dio/dio.dart';
 import 'package:todos_bloc_app/data/models/todo.dart';
 import 'package:todos_bloc_app/domain/entities/todo_entity.dart';
